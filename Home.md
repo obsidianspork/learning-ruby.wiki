@@ -14,7 +14,7 @@ A huge thank you to [@aussio](https://github.com/aussio/Journey-to-Dev/wiki) for
 - Learn the developer ways
   - [ ] Core Ruby Syntax
   - [ ] SQL Syntax
-  - [ ] Git, Vagrant
+  - [ ] Git, Vagrant, Chef
   - [ ] Continuous Deployment, TDD, BDD, Agile
 
 - Computer Science Principles
