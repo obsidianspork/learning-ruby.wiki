@@ -7,6 +7,7 @@ A huge thank you to [@aussio](https://github.com/aussio/Journey-to-Dev/wiki) for
 ##### Goals
 
 - Programming Design Principles
+ - [ ] [SOLID Principles](https://github.com/obsidianspork/learning-ruby/wiki/SOLID-Principles)
  - [ ] OOP Design
  - [ ] Core Principles
 
