@@ -18,7 +18,7 @@ A huge thank you to [@aussio](https://github.com/aussio/Journey-to-Dev/wiki) for
   - [ ] Continuous Deployment, TDD, BDD, Agile
 
 - Computer Science Principles
-  - [ ] Algorithms
+  - [ ] [Algorithms](https://github.com/obsidianspork/learning-ruby/wiki/Algorithms)
   - [ ] Data Structures
 
 - Ruby Frameworks
