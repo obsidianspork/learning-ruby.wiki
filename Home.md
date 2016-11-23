@@ -20,6 +20,12 @@ A huge thank you to [@aussio](https://github.com/aussio/Journey-to-Dev/wiki) for
   - [ ] Algorithms
   - [ ] Data Structures
 
+- Ruby Frameworks
+  - Ruby on Rails
+    - Upskills course: [Ruby on Rails Web Developer](http://upskillcourses.com/p/complete-web-developer-bootcamp)
+  - Sinatra
+  - Jekyll
+
 #### Future Steps
 
  - I'll be listing some future steps here as I progress through my learning.
