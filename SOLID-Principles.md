@@ -1,4 +1,4 @@
-## ****S****ingle Responsibility
+## Single Responsibility
    - A Class should only have a single responsibility. More intently, a given Class should only have one potential vector for change. 
 
 ## Open/Closed
