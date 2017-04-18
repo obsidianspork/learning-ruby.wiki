@@ -24,8 +24,6 @@ A huge thank you to [@aussio](https://github.com/aussio/Journey-to-Dev/wiki) for
 
 - Ruby Frameworks
   - Ruby on Rails
-    - Upskills course: [Ruby on Rails Web Developer](http://upskillcourses.com/p/complete-web-developer-bootcamp)
-    - Setup Vim configuration for Ruby on Rails development
   - Sinatra
   - Jekyll
 
